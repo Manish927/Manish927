@@ -17,9 +17,11 @@
 
 ## 👨‍💻 About Me
 
-I am a technology leader and hands-on engineer with 18+ years of experience designing and building high-performance, distributed and mission-critical platforms across **electronic trading, cybersecurity and enterprise infrastructure**.
+I am a technology leader and hands-on engineer with 18+ years of experience designing, building and scaling high-performance, distributed and mission-critical platforms across **electronic trading, cybersecurity and enterprise infrastructure**.
 
-My professional experience includes **Broadcom, Credit Suisse and LogicMonitor**. I enjoy solving complex engineering problems that demand strong systems fundamentals, thoughtful architecture, measurable performance and reliable execution.
+My professional experience includes **Broadcom, Credit Suisse**. I enjoy solving complex engineering problems that demand strong systems fundamentals, thoughtful architecture, measurable performance and reliable execution.
+
+Throughout my career, I have delivered measurable business and engineering outcomes, including 4× improvement in throughput, 60% fewer security false positives, 30% reduction in operational costs and over $134K in annual GCP savings. I have also led engineering teams of up to 20 professionals.
 
 My current focus is bringing together **systems engineering, cybersecurity intelligence and Agentic AI** to build the next generation of intelligent enterprise platforms.
 
