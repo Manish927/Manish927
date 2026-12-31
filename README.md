@@ -21,7 +21,7 @@ I am a Senior Principal Engineer with 18+ years of experience architecting, desi
 
 My background combines hands-on systems engineering with platform architecture, technical direction and engineering leadership. I work across **Modern C++ and Java, concurrency, multithreading, low-latency engineering, distributed systems and performance optimization**.
 
-My experience includes senior engineering roles at **Broadcom, LogicMonitor, Tally Solutions, Credit Suisse, Novell and HP**, alongside earlier engineering work at Persistent Systems and Accenture.
+My experience includes senior engineering roles at **Broadcom, Credit Suisse**, alongside earlier engineering work.
 
 Selected outcomes documented in my professional experience include:
 - **4× throughput improvement** through platform and performance engineering.
